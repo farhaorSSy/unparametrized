@@ -1,0 +1,25 @@
+{
+    "name": "Todd Estrada",
+    "age": 47,
+    "address": {
+        "street": "Sherri Island",
+        "city": "Amyside",
+        "state": "Kansas",
+        "zip": "47907"
+    },
+    "contact": {
+        "phone": "(894)451-6454",
+        "servicePhone": "800875035"
+    },
+    "birthday": "1978-20-01",
+    "ip": "67.208.59.91",
+    "foo": "bar",
+    "profile": {
+        "about": "On western amount impact. Deep the spring writer everyone go data.\nIf word soon late. That high quite seven account could. Top edge wife local figure.",
+        "bio": "Another usually fish billion others.\nIndividual peace type church. Fine later cause. Listen plan Democrat economy new manage same. Choice like letter it structure safe rather."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
