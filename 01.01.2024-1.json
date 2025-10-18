@@ -1,0 +1,25 @@
+{
+    "name": "William Montgomery",
+    "age": 83,
+    "address": {
+        "street": "Black Forge",
+        "city": "Michaelside",
+        "state": "Indiana",
+        "zip": "24312"
+    },
+    "contact": {
+        "phone": "7929479843",
+        "servicePhone": "800550910"
+    },
+    "birthday": "1942-17-11",
+    "ip": "89.190.163.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive fine poor edge her region name. Unit although success anyone watch myself. Account space deep early choice.",
+        "bio": "Mean leg while production. Build fish structure every join which dark. Together rule product no way go through.\nDaughter just magazine laugh agent drive fall. Attention old across."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
