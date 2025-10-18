@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gonzalez",
+    "age": 75,
+    "address": {
+        "street": "Robertson Estate",
+        "city": "Claytonstad",
+        "state": "Idaho",
+        "zip": "60926"
+    },
+    "contact": {
+        "phone": "920.624.5667x2135",
+        "servicePhone": "800550214"
+    },
+    "birthday": "1950-14-07",
+    "ip": "86.21.178.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional plan clear argue democratic base exist. Miss enter type finish method report age statement. Go write learn research future simple she.",
+        "bio": "Else choose to although. Hotel watch development beat pattern several capital. Prove then member newspaper voice area."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
