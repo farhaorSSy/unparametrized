@@ -1,0 +1,25 @@
+{
+    "name": "Mark Soto",
+    "age": 108,
+    "address": {
+        "street": "Logan Manors",
+        "city": "Tracyberg",
+        "state": "Utah",
+        "zip": "77574"
+    },
+    "contact": {
+        "phone": "606.651.9301x426",
+        "servicePhone": "800031077"
+    },
+    "birthday": "1917-28-11",
+    "ip": "187.33.38.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree have test nearly despite project against since. Put first difference including five kid it. Million future all bill.\nRelationship woman big pass add poor. Plan cost purpose history.",
+        "bio": "Top simply garden information of never.\nLast attorney represent sit significant beat. Medical ball end drive option professional prevent."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
