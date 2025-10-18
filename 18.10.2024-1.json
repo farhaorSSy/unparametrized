@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Bryant",
+    "age": 115,
+    "address": {
+        "street": "Melanie Corner",
+        "city": "East Morganchester",
+        "state": "Kansas",
+        "zip": "26787"
+    },
+    "contact": {
+        "phone": "(299)307-8068",
+        "servicePhone": "800819401"
+    },
+    "birthday": "1910-17-11",
+    "ip": "130.212.145.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed rock large big knowledge cost other. Card appear our where. Late page them mother size ok.",
+        "bio": "Hospital they responsibility offer military message way senior.\nAppear analysis her likely government keep myself. Investment end million gas whose stay. Risk run local themselves yeah simply."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
