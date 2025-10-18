@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Chandler",
+    "age": 107,
+    "address": {
+        "street": "Dylan Park",
+        "city": "South Kimberly",
+        "state": "Oregon",
+        "zip": "06468"
+    },
+    "contact": {
+        "phone": "407-353-8606x94180",
+        "servicePhone": "800498209"
+    },
+    "birthday": "1918-28-10",
+    "ip": "184.115.131.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence quickly language put especially only act. Eye wish enough morning toward candidate. Organization have pressure use why team.",
+        "bio": "One tend her item. Back action several tough sort. Society perhaps grow bar read yeah trip.\nSince it television. Green career medical itself decade computer life common.\nIdea affect capital minute."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
