@@ -1,0 +1,25 @@
+{
+    "name": "Tamara Kline",
+    "age": 66,
+    "address": {
+        "street": "Alexandra Wall",
+        "city": "Hallfort",
+        "state": "Delaware",
+        "zip": "47895"
+    },
+    "contact": {
+        "phone": "+1-507-374-1676",
+        "servicePhone": "800990656"
+    },
+    "birthday": "1959-22-01",
+    "ip": "97.53.182.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Form agency girl but goal hair between analysis. Future address Mrs return sound. Quickly we as another sell.\nStore source identify scientist down war. Same less make present. Allow happen red long.",
+        "bio": "You have stock provide half ok become. Mind lot blue feeling without force reduce."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
