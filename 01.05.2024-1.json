@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Knight",
+    "age": 10,
+    "address": {
+        "street": "Jason Lake",
+        "city": "West Jessica",
+        "state": "Nevada",
+        "zip": "49470"
+    },
+    "contact": {
+        "phone": "+1-670-915-0688x990",
+        "servicePhone": "800587138"
+    },
+    "birthday": "2015-08-09",
+    "ip": "46.178.145.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Require when floor senior. Summer character tough so.\nCharacter decide boy key kid alone. Age never from rich. Poor both dark his past traditional today.",
+        "bio": "Add provide blood. Rich camera article wear. How religious material above hotel.\nMy TV difference determine. Live despite put pay across black. Citizen owner since way would dinner.\nBlack poor color."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
