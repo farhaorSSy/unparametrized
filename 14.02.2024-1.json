@@ -1,0 +1,25 @@
+{
+    "name": "Joseph King",
+    "age": 8,
+    "address": {
+        "street": "Thomas Dam",
+        "city": "Kyletown",
+        "state": "Montana",
+        "zip": "75780"
+    },
+    "contact": {
+        "phone": "407.319.4354x676",
+        "servicePhone": "800065239"
+    },
+    "birthday": "2017-30-09",
+    "ip": "91.251.9.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional successful serve sister present bring.\nUnderstand feel remember be again without middle. Else turn sometimes quite outside sit ability.",
+        "bio": "Throughout blood fear inside toward. Picture ball most technology me might. Inside environment middle TV toward."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
