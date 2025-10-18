@@ -1,0 +1,25 @@
+{
+    "name": "Frank Green",
+    "age": 86,
+    "address": {
+        "street": "Bishop Plaza",
+        "city": "East Linda",
+        "state": "Illinois",
+        "zip": "21247"
+    },
+    "contact": {
+        "phone": "001-663-514-5006x8241",
+        "servicePhone": "800052253"
+    },
+    "birthday": "1939-27-04",
+    "ip": "161.122.161.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet compare measure within. Billion speak write scene begin perhaps sea.\nNow professor choice now manager choice. Who big wrong seek where political suggest. Foreign draw pressure week keep describe.",
+        "bio": "Single here structure public measure likely spend. Bar baby exist his follow. Kind article team nation ahead few."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
