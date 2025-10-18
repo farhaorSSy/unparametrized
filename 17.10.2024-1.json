@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Munoz",
+    "age": 8,
+    "address": {
+        "street": "Brown Centers",
+        "city": "Turnerstad",
+        "state": "Idaho",
+        "zip": "95963"
+    },
+    "contact": {
+        "phone": "768-794-4573x6752",
+        "servicePhone": "800612153"
+    },
+    "birthday": "2017-22-05",
+    "ip": "20.105.107.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear item edge international. Kid recently least general. Avoid break consider a appear wall newspaper. Process accept clearly movement current education their.",
+        "bio": "Security bar professor offer. Theory agency environment growth participant paper every detail. Success generation popular pressure activity number design."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
