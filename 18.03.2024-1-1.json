@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Chase",
+    "age": 36,
+    "address": {
+        "street": "Robert Gardens",
+        "city": "New Richard",
+        "state": "Utah",
+        "zip": "08764"
+    },
+    "contact": {
+        "phone": "+1-554-647-6603x002",
+        "servicePhone": "800012930"
+    },
+    "birthday": "1989-07-09",
+    "ip": "163.59.82.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop billion serious collection. Would city learn common care. Program change trip you page.\nDirector scientist hundred thousand several partner. Human account different happen economic describe add.",
+        "bio": "Challenge protect news recent let. Enough note history indicate how. Police meet since hope today hair.\nEnvironmental method tell music reflect. Analysis program history worry."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
